@@ -8,22 +8,22 @@
 
 I like taking an everyday problem from a company (orders, stock, picking errors) and turning it into a simple system that people actually use. Almost everything here started that way.
 
-**Now:** building [Bordaveiro ERP](https://github.com/matheussouzav17/bordaveiro-erp), an order, stock and customer-portal system for an embroidery business.
+**Now:** building an ERP for a small business, with orders, quotes, stock and a customer portal.
 
 <br>
 
 ### Tools
 
-| | |
-|---|---|
-| **Languages** | JavaScript / Python / SQL / HTML / CSS |
-| **Back-end** | Node.js / Express / FastAPI / Pydantic / JWT / bcrypt |
-| **Front-end** | HTML / CSS / vanilla JavaScript / Tailwind CSS |
-| **Data** | PostgreSQL / Supabase / SQLite |
-| **Data apps** | Streamlit / Excel and PDF export |
-| **AI** | Claude API (Anthropic) / Structured Outputs |
-| **Testing** | pytest |
-| **Version control** | Git / GitHub |
+<table>
+  <tr><td><b>Languages</b></td><td>JavaScript / Python / SQL / HTML / CSS</td></tr>
+  <tr><td><b>Back-end</b></td><td>Node.js / Express / FastAPI / Pydantic / JWT / bcrypt</td></tr>
+  <tr><td><b>Front-end</b></td><td>HTML / CSS / vanilla JavaScript / Tailwind CSS</td></tr>
+  <tr><td><b>Data</b></td><td>PostgreSQL / Supabase / SQLite</td></tr>
+  <tr><td><b>Data apps</b></td><td>Streamlit / Excel and PDF export</td></tr>
+  <tr><td><b>AI</b></td><td>Claude API (Anthropic) / Structured Outputs</td></tr>
+  <tr><td><b>Testing</b></td><td>pytest</td></tr>
+  <tr><td><b>Version control</b></td><td>Git / GitHub</td></tr>
+</table>
 
 <br>
 
@@ -32,8 +32,8 @@ I like taking an everyday problem from a company (orders, stock, picking errors)
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/matheussouzav17/bordaveiro-erp"><b>Bordaveiro ERP</b></a><br>
-      <sub>Orders, quotes, stock and customer management for an embroidery business, with a customer portal, PDF quotes and an installable app (PWA).</sub><br><br>
+      <b>ERP for a small business</b><br>
+      <sub>Orders, quotes, stock and customer management for a small business, with a customer portal, PDF quotes and an installable app (PWA).</sub><br><br>
       <code>Node.js</code> <code>Express 5</code> <code>Supabase</code> <code>JWT</code> <code>PWA</code>
     </td>
     <td width="50%" valign="top">
