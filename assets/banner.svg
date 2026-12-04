@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b22"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#30363d"/>
+    </pattern>
+    <style>
+      .name { font-family: 'Bebas Neue', 'Oswald', 'Arial Narrow', Impact, 'Haettenschweiler', sans-serif; font-weight: 700; font-size: 112px; letter-spacing: -1px; }
+      .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; font-size: 15px; }
+    </style>
+  </defs>
+
+  <rect width="1100" height="300" rx="14" fill="url(#bg)"/>
+  <rect x="700" width="400" height="300" fill="url(#dots)" opacity="0.6"/>
+
+  <!-- nome -->
+  <text x="56" y="138" class="name" fill="#e6edf3" textLength="400" lengthAdjust="spacingAndGlyphs">MATHEUS</text>
+  <rect x="478" y="122" width="110" height="6" rx="3" fill="#8b5cf6">
+    <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.2s" repeatCount="indefinite"/>
+  </rect>
+  <text x="56" y="238" class="name" fill="none" stroke="#e6edf3" stroke-width="2" textLength="290" lengthAdjust="spacingAndGlyphs">SOUZA</text>
+
+  <!-- subtítulo -->
+  <circle cx="62" cy="270" r="5" fill="#8b5cf6"/>
+  <text x="78" y="275" class="mono" fill="#e6edf3" font-weight="700">Programação de Sistemas de Informação</text>
+  <text x="438" y="275" class="mono" fill="#8b949e">/  Full-stack · Automação · IA</text>
+
+  <!-- símbolo: janela de terminal -->
+  <g transform="translate(790 58)">
+    <rect width="230" height="170" rx="12" fill="#0d1117" stroke="#e6edf3" stroke-width="2.5"/>
+    <line x1="0" y1="36" x2="230" y2="36" stroke="#e6edf3" stroke-width="2.5"/>
+    <circle cx="22" cy="18" r="6" fill="none" stroke="#e6edf3" stroke-width="2"/>
+    <circle cx="42" cy="18" r="6" fill="none" stroke="#e6edf3" stroke-width="2"/>
+    <circle cx="62" cy="18" r="6" fill="#8b5cf6"/>
+    <path d="M30 78 L62 104 L30 130" fill="none" stroke="#e6edf3" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="80" y="124" width="56" height="8" rx="4" fill="#8b5cf6">
+      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;0.45;0.5;0.95;1" dur="1.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>
