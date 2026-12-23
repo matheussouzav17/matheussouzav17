@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="250" viewBox="0 0 880 250" role="img" aria-label="Matheus Souza. Junior Full-Stack Developer. Web apps, data and AI that solve real business problems.">
+<style>
+text { font-family: 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif; }
+.m { font-family: 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; }
+
+.a { animation: a 14s ease-in-out infinite alternate; } .b { animation: b 18s ease-in-out infinite alternate; }
+@keyframes a { to { transform: translate(80px, 30px); } } @keyframes b { to { transform: translate(-100px, -20px); } }
+.in { animation: in .8s ease-out both; } @keyframes in { from { opacity: 0; transform: translateY(8px); } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<defs><linearGradient id="g"><stop stop-color="#3B82F6"/><stop offset="1" stop-color="#38BDF8"/></linearGradient><clipPath id="c"><rect width="880" height="250" rx="18"/></clipPath><filter id="f" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="46"/></filter><pattern id="p" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#D7E2EA" stroke-opacity=".05"/></pattern></defs>
+<g clip-path="url(#c)"><rect width="880" height="250" fill="#0B0D12"/><rect width="880" height="250" fill="url(#p)"/><g filter="url(#f)"><circle class="a" cx="660" cy="20" r="105" fill="#1D4ED8" opacity=".6"/><circle class="b" cx="840" cy="230" r="95" fill="#38BDF8" opacity=".26"/></g></g><rect x=".5" y=".5" width="879" height="249" rx="18" fill="none" stroke="#D7E2EA" stroke-opacity="0.14"/><g transform="translate(60 75)"><g fill="none" stroke-width="17" stroke-linejoin="round" stroke-linecap="round">
+<path d="M0 100V0L36 48L72 0V100" stroke="#F1F5F9"/>
+<path d="M156 0H122A25 25 0 0 0 122 50H134A25 25 0 0 1 134 100H98" stroke="url(#g)"/></g></g><g class="in"><text x="268" y="98" font-size="46" fill="#F1F5F9" font-weight="700" class="" text-anchor="start">Matheus Souza</text><text x="268" y="132" font-size="21" fill="url(#g)" font-weight="600" class="" text-anchor="start">Junior Full-Stack Developer</text><rect x="268" y="148" width="120" height="3" rx="1.5" fill="url(#g)"/><text x="268" y="180" font-size="15.5" fill="#DCE6EE" font-weight="400" class="" text-anchor="start">Web apps, data and AI that solve real business problems</text><text x="268" y="207" font-size="13" fill="#93A1B2" font-weight="400" class="m" text-anchor="start">~ Aveiro, Portugal · open to opportunities</text></g>
+</svg>
